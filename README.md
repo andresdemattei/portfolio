@@ -1,3 +1,3 @@
 # Portfolio | Andrés Demattei Cascella
 
-En mi portfolio de desarrollo web muestro dos demos interactivas: una tienda online con catálogo y carrito, y un sistema para gimnasios con control de membresías y registro de asistencia.
+Soy desarrollador web full stack con foco en frontend. Me interesa crear interfaces claras y fáciles de usar. En este portfolio comparto una selección de proyectos de desarrollo web.
