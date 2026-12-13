@@ -1,3 +1,3 @@
 # Portfolio | Andrés Demattei Cascella
 
-Portfolio de Andrés Demattei Cascella. Demos interactivas de desarrollo web: comercio electrónico con catálogo y carrito, y gestión de gimnasios con control de membresías y asistencia.
+En mi portfolio de desarrollo web muestro dos demos interactivas: una tienda online con catálogo y carrito, y un sistema para gimnasios con control de membresías y registro de asistencia.
