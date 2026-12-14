@@ -1,0 +1,209 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#112921"><meta name="description" content="Un sistema de caja para cargar pedidos, registrar cobros y cerrar el turno. Todos los importes y ventas son ficticios."><title>Caja de Turno · Portfolio web</title><link rel="stylesheet" href="style.css"><style>
+
+[hidden]{display:none!important}.home .thumb-pos{background:#f1e0b6}.home .thumb-pos .mini-metrics span,.home .thumb-pos .mini-row{background:#f7edcf}.home .project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.home .work-card p:not(.tag){font-size:.98rem}.app-page{--app:#234e40;--app-dark:#14382d;--app-soft:#dcebe1;--app-mark:#d5f691;--app-ink:#153a2d;background:#f1f5f0}.app-shop{--app:#1d3f77;--app-dark:#142b52;--app-soft:#e0eaf7;--app-mark:#ffc68d;--app-ink:#192c4e;background:#f2f5fa}.app-pos{--app:#654114;--app-dark:#352814;--app-soft:#f7eacb;--app-mark:#f9cf68;--app-ink:#503613;background:#f7f5ee}.app-hero{background:var(--app-dark);color:#fcfffa}.app-hero-inner{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);align-items:end;gap:clamp(1.2rem,5vw,4rem);padding:clamp(2.65rem,7vw,5.7rem) 0}.app-hero h1{font-size:clamp(2.7rem,8vw,6.2rem);overflow-wrap:anywhere}.app-hero h1 span,.app-hero .eyebrow{color:var(--app-mark)}.app-intro{font-size:clamp(1.05rem,2.3vw,1.23rem);max-width:40rem;margin:.9rem 0 1.5rem}.app-hero aside{border-left:3px solid var(--app-mark);padding:.1rem 1rem}.app-hero aside p:last-child{margin:0}.app-hero .btn{background:var(--app-mark);color:var(--app-dark)}.app-main{padding:1.5rem 0 clamp(2.1rem,5vw,4rem)}.demo-head,.total,.state-bar{display:flex;justify-content:space-between;gap:.7rem;align-items:center;flex-wrap:wrap}.demo-head .tag{margin:0}.notice{background:var(--app-soft);border-left:.25rem solid var(--app);font-weight:620;color:var(--app-ink);padding:.68rem .92rem;margin:.8rem 0 1.1rem;min-height:2.85rem}.notice.warn{background:#ffead9;border-color:#973e1b;color:#663213}.workspace{display:grid;gap:1rem}.split{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start}.panel{background:white;border:1px solid #d5dfd7;border-radius:.88rem;padding:clamp(1rem,2.5vw,1.5rem);min-width:0}.panel h2,.app-page dialog h2{font-size:clamp(1.6rem,3vw,2rem);margin:0 0 1rem}.stacked{display:grid;gap:1rem}.form-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:.65rem}.app-page label{display:grid;gap:.28rem;font-size:.93rem;font-weight:670;margin:0 0 .75rem;min-width:0}.app-page input,.app-page select{border:1px solid #81948c;border-radius:.43rem;background:#fcfdfa;color:#203328;min-height:44px;font:inherit;padding:.5rem .7rem;width:100%;min-width:0}.app-page button{background:var(--app);color:#fff}.app-page button:hover:not(:disabled){background:var(--app-dark)}.app-page button.alt{background:#fff;color:var(--app-dark);border-color:#aebfb5}.app-page button.alt:hover:not(:disabled){background:var(--app-soft)}.app-page button:disabled{background:#e9eeeb;color:#55655d}.app-page .small{font-size:.9rem;color:#43594e}.app-page p.small{margin:.55rem 0}.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.tile{display:grid;grid-template-rows:auto 1fr;border:1px solid #dbe2df;border-radius:.65rem;overflow:hidden;min-width:0}.tile-art{min-height:5.2rem;display:grid;place-items:center;background:#c9dbf5;--tile:#2b4c79}.tile-art.amber{background:#fae4bd;--tile:#794219}.tile-art.green{background:#d6e5cd;--tile:#355537}.tile-art.mint{background:#d1ece2;--tile:#26594f}.tile-art.violet{background:#eadff0;--tile:#514171}.tile-art span{background:var(--tile);color:white;border:1px solid #ffffff80;border-radius:.32rem;padding:.24rem .6rem;font-weight:800;font-size:.9rem;letter-spacing:.08em;box-shadow:0 4px 0 #0003}.app-shop .tile-art span{display:grid;place-items:center;height:3.3rem;min-width:2.4rem;position:relative;margin-top:.5rem}.app-shop .tile-art span:before{content:'';height:.42rem;width:1.3rem;position:absolute;top:-.43rem;background:var(--tile);border-radius:.14rem .14rem 0 0}.tile-body{padding:.7rem;display:flex;flex-direction:column;gap:.27rem}.tile-category{margin:0;color:var(--app-ink);font-weight:700;font-size:.82rem;letter-spacing:.045em;text-transform:uppercase}.tile h3{font-size:1.16rem;letter-spacing:-.025em;line-height:1.25}.tile-price{font-size:1.12rem}.tile-actions,.row-actions,.qty{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.tile-actions{margin-top:auto;padding-top:.35rem}.tile-actions button,.row-actions button{padding:.42rem .56rem}.row{display:flex;justify-content:space-between;align-items:center;gap:.55rem;border-top:1px solid #dce5df;padding:.65rem 0}.row-main{display:grid;justify-items:start;gap:.15rem;min-width:0;overflow-wrap:anywhere}.qty{flex-wrap:nowrap}.qty button{padding:.28rem .4rem;min-width:34px}.total{border-top:1px solid #dce5df;padding:.65rem 0;font-size:1.05rem}.empty{color:#53655b;margin:.45rem 0}.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin-bottom:.9rem}.stat{border:1px solid #d4ded4;border-radius:.5rem;background:var(--app-soft);padding:.65rem .8rem;overflow-wrap:anywhere}.stat strong{display:block;font-size:clamp(1.05rem,2.5vw,1.55rem)}.state-bar{margin:0 0 1rem;background:#fff;border:1px solid #d9dacb;border-radius:.55rem;padding:.7rem 1rem}.close-panel{margin-top:1rem}.close-panel form{max-width:26rem}.app-page dialog{width:min(30rem,calc(100% - 1.5rem));max-height:calc(100% - 2rem);overflow:auto;border:1px solid #a4b3aa;border-radius:1rem;padding:1.35rem;color:var(--app-ink)}.app-page dialog::backdrop{background:#14261eae}.app-page dialog form[method=dialog]{margin-top:.6rem}.app-page dialog .tile-art{margin-bottom:.8rem}.app-case{background:var(--app-soft);padding:clamp(2.2rem,6vw,4rem) 0}.app-case dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0 0}.app-case dl div{border-top:1px solid #96aa9e;padding-top:.65rem}.app-case dt{font-weight:800}.app-case dd{margin:.25rem 0 0}.close-panel a{scroll-margin-top:1rem}
+@media(max-width:940px){.home .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.member-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:760px){.app-hero-inner,.split{grid-template-columns:1fr}.app-case dl{grid-template-columns:1fr}.app-shop .split .side{order:1}.app-pos .close-panel{margin-top:1rem}}
+@media(max-width:530px){.home .project-grid{grid-template-columns:1fr}.app-page .wrap{width:calc(100% - 1.4rem)}.form-grid,.app-page .product-grid{grid-template-columns:1fr}.app-page .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-page .tile-art{min-height:4.45rem}.tile-actions button{padding:.4rem .6rem}.app-page .top nav{gap:.55rem}}
+
+</style><script type="module">
+
+export const money=(n)=>new Intl.NumberFormat('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0}).format(n);
+const zone='America/Argentina/Buenos_Aires';
+export const day=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:zone}).format(new Date());
+export const plus=(iso,n)=>{const d=new Date(iso+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+export const expiry=(until,today,plan)=>plus(until>=today?until:today, plan==='Trimestral'?90:30);
+export const sum=(cart,products)=>Object.entries(cart).reduce((n,[id,q])=>n+q*products.find(p=>p.id===id).price,0);
+export const totals=(shift)=>{const cash=shift.sales.filter(s=>s.method==='cash').reduce((a,s)=>a+s.total,0);const card=shift.sales.filter(s=>s.method==='card').reduce((a,s)=>a+s.total,0);return {cash,card,expected:shift.opening+cash,all:cash+card}};
+export const changeFor=(total,received)=>Number.isSafeInteger(received)&&received>=total?received-total:null;
+export const mayEnter=(member,today,visits)=>member.until<today?'due':visits.some(v=>v.id===member.id&&v.date===today)?'duplicate':'ok';
+const norm=s=>s.toLocaleLowerCase('es').normalize('NFD').replace(/\p{Diacritic}/gu,'');
+const $=id=>document.getElementById(id), app=typeof document==='undefined'?null:document.body.dataset.app;
+const stamp=()=>new Intl.DateTimeFormat('es-AR',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date());
+const readable=iso=>iso?iso.split('-').reverse().join('/'):'Sin pago';
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const group=(cls,...items)=>{const d=el('div',null,cls);d.append(...items);return d};
+const btn=(txt,fn,{alt=false,disabled=false,label}={})=>{const b=el('button',txt,alt?'alt':'');b.type='button';b.disabled=disabled;if(label)b.setAttribute('aria-label',label);b.onclick=fn;return b};
+const message=(str,error=false)=>{const n=$('feedback');n.classList.toggle('warn',error);n.textContent=str};
+const key='adc-demo-v4-'+app;
+const dataset=[
+ {id:'shampoo',name:'Shampoo pH neutro',category:'Lavado',price:8900,stock:5,size:'500 ml',tone:'blue',desc:'Para un lavado de mantenimiento que no agreda la protección de la pintura. Lo podés usar con manopla y dos baldes.'},
+ {id:'espuma',name:'Espuma activa',category:'Lavado',price:12300,stock:3,size:'600 ml',tone:'amber',desc:'Prelavado espumante para aflojar suciedad antes del lavado de contacto.'},
+ {id:'interior',name:'Limpiador interior',category:'Interior',price:9500,stock:4,size:'500 ml',tone:'green',desc:'Para plásticos interiores y terminaciones lavables. Aplicalo sobre una microfibra y probá primero en una zona poco visible.'},
+ {id:'micro',name:'Paño de microfibra',category:'Interior',price:4500,stock:7,size:'40 × 40 cm',tone:'mint',desc:'Microfibra suave para el secado de piezas pequeñas o el repaso del interior.'},
+ {id:'cera',name:'Cera rápida',category:'Protección',price:15800,stock:2,size:'500 ml',tone:'violet',desc:'Protección de mantenimiento de aplicación rápida, pensada para superficies limpias y secas.'},
+ {id:'sellador',name:'Sellador sintético',category:'Protección',price:20400,stock:0,size:'250 ml',tone:'blue',desc:'Una opción de protección de acabado brillante. Este producto se muestra agotado para probar ese estado.'}
+];
+const menu=[
+{id:'burger',name:'Hamburguesa clásica',category:'Principal',price:10500,tone:'amber',mark:'HC'},
+{id:'double',name:'Hamburguesa doble',category:'Principal',price:13900,tone:'blue',mark:'HD'},
+{id:'wrap',name:'Wrap veggie',category:'Principal',price:9400,tone:'green',mark:'WV'},
+{id:'fries',name:'Papas',category:'Acompañamiento',price:3900,tone:'violet',mark:'PP'},
+{id:'water',name:'Agua',category:'Bebida',price:2100,tone:'mint',mark:'AG'},
+{id:'soda',name:'Gaseosa',category:'Bebida',price:2700,tone:'amber',mark:'GS'}
+];
+const blank=()=> app==='shop'?{cart:{},sold:{},seq:0}:app==='gym'?{seq:104,members:[
+{id:101,name:'Mateo Demo',plan:'Mensual',until:plus(day(),12)},
+{id:102,name:'Valentina Demo',plan:'Mensual',until:plus(day(),-3)},
+{id:103,name:'Camila Demo',plan:'Trimestral',until:plus(day(),45)},
+{id:104,name:'Julián Demo',plan:'Mensual',until:plus(day(),-8)}],events:[],visits:[]}: {cart:{},shift:{state:'idle',opening:0,sales:[],counted:null}};
+let state=blank();
+if(app){try{const raw=localStorage.getItem(key);if(raw)state=JSON.parse(raw)}catch{}}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{}};
+const changeCart=(id,delta)=>{const n=(state.cart[id]??0)+delta;if(n<=0)delete state.cart[id];else state.cart[id]=n;save()};
+function cartView(products,add,remove){
+ const target=$('cart');target.replaceChildren();
+ if(!Object.keys(state.cart).length){target.append(el('p','Todavía no agregaste productos.','empty'));return}
+ for(const [id,q] of Object.entries(state.cart)){
+   const p=products.find(i=>i.id===id);
+   target.append(group('row',group('row-main',el('strong',p.name),el('span',money(p.price*q),'small')),group('qty',btn('−',()=>remove(id),{alt:true,label:'Quitar una unidad de '+p.name}),el('span',q),btn('+',()=>add(id),{alt:true,label:'Sumar una unidad de '+p.name}))));
+ }
+}
+const art=p=>{const a=group('tile-art '+p.tone,el('span',p.mark??(p.size.includes('ml')?'BG':'MICRO')));a.setAttribute('aria-hidden','true');return a};
+function tile(p,caption,actions){
+ const heading=el('h3',p.name);
+ return group('tile',art(p),group('tile-body',el('p',p.category,'tile-category'),heading,el('span',caption,'small'),el('strong',money(p.price),'tile-price'),group('tile-actions',...actions)));
+}
+function shop(){
+ const query=norm($('search').value.trim()), cat=$('category').value;
+ const list=dataset.filter(p=>(!cat||cat===p.category)&&norm(p.name).includes(query));
+ $('results').textContent=list.length+' producto'+(list.length===1?'':'s');
+ const available=p=>p.stock-(state.sold[p.id]??0);
+ const add=id=>{
+  const p=dataset.find(i=>i.id===id);
+  if((state.cart[id]??0)>=available(p)){message('No hay más unidades disponibles de '+p.name+'.',true);return}
+  changeCart(id,1);message(p.name+' agregado al carrito.');shop();
+ };
+ const remove=id=>{changeCart(id,-1);message('Carrito actualizado.');shop()};
+ const detail=p=>{
+  const dialog=$('product-dialog');
+  const h=el('h2',p.name);h.id='product-title';
+  const inCart=state.cart[p.id]??0;
+  const body=$('product-content');body.replaceChildren(art(p),h,el('p',p.desc),
+    el('p',p.size+' · '+(available(p)?available(p)+' en stock':'Sin stock'),'small'),
+    el('p',money(p.price),'tile-price'),
+    btn('Agregar al carrito',()=>{add(p.id);dialog.close()},{disabled:inCart>=available(p)}));
+  dialog.showModal();
+ };
+ $('catalog').replaceChildren(...list.map(p=>tile(p,p.size+' · '+(available(p)?available(p)+' en stock':'Agotado'),[
+  btn('Ver ficha',()=>detail(p),{alt:true,label:'Ver ficha de '+p.name}),
+  btn('Agregar',()=>add(p.id),{disabled:(state.cart[p.id]??0)>=available(p),label:'Agregar '+p.name})])));
+ if(!list.length)$('catalog').append(el('p','No hay productos con esos filtros.','empty'));
+ cartView(dataset,add,remove);const n=sum(state.cart,dataset);$('total').textContent=money(n);
+ $('checkout').disabled=!n;
+ $('checkout').onclick=()=>{ $('delivery').selectedIndex=0;orderTotal();$('order-dialog').showModal() };
+}
+function orderTotal(){ $('order-total').textContent=money(sum(state.cart,dataset)+Number($('delivery').value)); }
+function shopInit(){
+ $('search').oninput=shop;$('category').onchange=shop;$('delivery').onchange=orderTotal;
+ $('cancel-order').onclick=()=>$('order-dialog').close();
+ $('order-form').onsubmit=e=>{
+  e.preventDefault();let n=sum(state.cart,dataset);if(!n)return;
+  n+=Number($('delivery').value);
+  Object.entries(state.cart).forEach(([id,q])=>state.sold[id]=(state.sold[id]??0)+q);
+  state.seq++;state.cart={};save();$('order-dialog').close();shop();
+  message('Pedido de prueba BG-'+String(state.seq).padStart(3,'0')+' confirmado por '+money(n)+'. No se realizó ningún cobro.');
+ };
+ shop();
+}
+const stat=(label,value)=>group('stat',el('span',label,'small'),el('strong',value));
+function gym(){
+ const today=day(), query=norm($('search').value.trim()), f=$('status-filter').value;
+ const live=state.members.filter(m=>m.until>=today).length;
+ $('metrics').replaceChildren(stat('Socios',state.members.length),stat('Cuotas al día',live),stat('Ingresos de hoy',state.visits.filter(x=>x.date===today).length));
+ const matches=state.members.filter(m=>(!f||(m.until>=today)===(f==='active'))&&norm(m.name+' #'+m.id).includes(query));
+ const members=$('members');members.replaceChildren();
+ if(!matches.length)members.append(el('p','No hay socios con esos filtros.','empty'));
+ for(const m of matches){
+  const ok=m.until>=today;
+  const renew=()=>{m.until=expiry(m.until,today,m.plan);state.events.unshift({date:today,at:stamp(),text:'Cuota renovada · '+m.name});save();gym();message('Cuota de '+m.name+' renovada hasta el '+readable(m.until)+'.')};
+  const visit=()=>{
+   const result=mayEnter(m,today,state.visits);
+   if(result==='due')return message('Ingreso bloqueado: la cuota de '+m.name+' está vencida.',true);
+   if(result==='duplicate')return message(m.name+' ya tiene un ingreso registrado hoy.',true);
+   state.visits.push({id:m.id,date:today});state.events.unshift({date:today,at:stamp(),text:'Ingreso registrado · '+m.name});save();gym();message('Ingreso de '+m.name+' registrado a las '+stamp()+'.');
+  };
+  members.append(group('row member-row',group('row-main',el('strong',m.name+' #'+m.id),el('span',m.plan+' · '+(m.until?'Vence '+readable(m.until):'Sin pago'),'small'),el('span',ok?'Al día':'Cuota vencida',ok?'badge ok':'badge due')),
+   group('row-actions',btn('Renovar cuota',renew,{alt:true,label:'Renovar cuota de '+m.name}),btn('Registrar ingreso',visit,{label:'Registrar ingreso de '+m.name}))));
+ }
+ $('history').replaceChildren(...state.events.slice(0,10).map(e=>group('row',group('row-main',el('strong',e.text),el('span',readable(e.date)+' · '+e.at,'small')))));
+ if(!state.events.length)$('history').append(el('p','Las altas, renovaciones e ingresos aparecerán acá.','empty'));
+}
+function gymInit(){
+ $('search').oninput=gym;$('status-filter').onchange=gym;
+ $('member-form').onsubmit=e=>{
+  e.preventDefault();const fd=new FormData(e.currentTarget), name=String(fd.get('name')).trim();
+  if(name.length<3||name.length>60)return message('Ingresá un nombre de muestra de 3 a 60 caracteres.',true);
+  if(state.members.some(m=>norm(m.name)===norm(name)))return message('Ya hay un socio con ese nombre de muestra.',true);
+  state.seq++;state.members.push({id:state.seq,name,plan:String(fd.get('plan')),until:''});
+  state.events.unshift({date:day(),at:stamp(),text:'Alta de socio · '+name});save();e.currentTarget.reset();$('search').value=String(state.seq);$('status-filter').value='';gym();
+  message(name+' fue dado de alta como socio #'+state.seq+'. La cuota quedó pendiente.');
+ };
+ gym();
+}
+function posQuote(){
+ const amt=sum(state.cart,menu),cash=$('payment').value==='cash', received=$('received');
+ $('received-label').hidden=!cash;received.required=cash&&amt>0&&state.shift.state==='open';
+ const n=received.value===''?null:changeFor(amt,Number(received.value));
+ $('change').textContent= !amt?'Agregá un producto para cobrar.':!cash?'Pago de prueba sin datos de tarjeta.':n===null?'Ingresá un importe suficiente para cubrir el total.':'Vuelto: '+money(n);
+ $('charge').disabled=state.shift.state!=='open'||!amt||(cash&&n===null);
+}
+function pos(){
+ const shift=state.shift, open=shift.state==='open', n=totals(shift);
+ $('shift-state').replaceChildren(el('strong',open?'Caja abierta':shift.state==='closed'?'Caja cerrada':'Caja sin abrir'),
+  el('span',open?'Fondo inicial: '+money(shift.opening):shift.state==='closed'?'Cierre registrado en este navegador.':'Abrí el turno para cargar pedidos.','small'));
+ if(shift.state==='idle'){const link=el('a','Ir a apertura');link.href='#abrir-caja';$('shift-state').append(link);}
+ const q=norm($('search').value.trim());
+ const add=id=>{if(!open)return message('Abrí la caja antes de agregar productos.',true);if((state.cart[id]??0)>=99)return message('Máximo 99 unidades por producto en esta demo.',true);changeCart(id,1);pos();};
+ const remove=id=>{if(open){changeCart(id,-1);pos()}};
+ const list=menu.filter(p=>norm(p.name).includes(q));
+ $('menu').replaceChildren(...list.map(p=>tile(p,p.category,[btn('Agregar',()=>add(p.id),{disabled:!open,label:'Agregar '+p.name})])));
+ if(!list.length)$('menu').append(el('p','No hay productos con esa búsqueda.','empty'));
+ cartView(menu,add,remove);$('total').textContent=money(sum(state.cart,menu));posQuote();
+ $('sales').replaceChildren(...shift.sales.slice(-8).reverse().map(s=>group('row',group('row-main',el('strong','Venta '+s.no+' · '+money(s.total)),el('span',(s.method==='cash'?'Efectivo':'Tarjeta simulada')+' · '+s.at,'small')))));
+ if(!shift.sales.length)$('sales').append(el('p','Todavía no hay ventas en este turno.','empty'));
+ const control=$('shift-controls');control.replaceChildren();
+ const inputMoney=(id,txt,val)=>{
+  const label=el('label',txt), input=el('input');input.type='number';input.id=id;input.min='0';input.max='100000000';input.step='1';input.required=true;input.inputMode='numeric';input.value=val;label.append(input);return [label,input];
+ };
+ if(shift.state==='idle'){
+  const form=el('form'),[label,input]=inputMoney('opening','Fondo inicial ($)','10000');
+  form.append(label,el('button','Abrir turno'));form.onsubmit=e=>{e.preventDefault();if(input.value==='')return;state.shift={state:'open',opening:Number(input.value),sales:[],counted:null};save();pos();message('Caja abierta con '+money(state.shift.opening)+' de fondo inicial.')};control.append(form);return;
+ }
+ control.append(group('stat-grid',stat('Ventas en efectivo',money(n.cash)),stat('Ventas con tarjeta',money(n.card)),stat('Efectivo esperado',money(n.expected)),stat('Ventas totales',money(n.all))));
+ if(open){
+  const form=el('form'),[label,input]=inputMoney('counted','Efectivo contado ($)','');
+  form.append(label,el('button','Cerrar turno'));form.onsubmit=e=>{
+   e.preventDefault();if(Object.keys(state.cart).length)return message('Terminá o vaciá el pedido antes de cerrar el turno.',true);
+   shift.state='closed';shift.counted=Number(input.value);save();pos();const diff=shift.counted-n.expected;
+   message(diff?'Turno cerrado. Diferencia: '+money(diff)+'.':'Turno cerrado sin diferencias.');};
+  control.append(form);
+ }else{
+   const diff=shift.counted-n.expected;
+   control.append(el('p','Efectivo contado: '+money(shift.counted)+' · Diferencia: '+money(diff)),btn('Abrir otro turno',()=>{state=blank();$('received').value='';save();pos();message('Listo para abrir otro turno.')},{alt:true}));
+ }
+}
+function posInit(){
+ $('search').oninput=pos;$('payment').onchange=posQuote;$('received').oninput=posQuote;
+ $('charge-form').onsubmit=e=>{
+  e.preventDefault();const s=state.shift,total=sum(state.cart,menu),method=$('payment').value;
+  if(s.state!=='open'||!total)return;
+  const change=method==='cash'?changeFor(total,Number($('received').value)):0;
+  if(change===null)return message('El importe no cubre el total del pedido.',true);
+  const no=String(s.sales.length+1).padStart(3,'0');
+  s.sales.push({no,total,method,change,at:stamp()});state.cart={};$('received').value='';save();pos();
+  message('Venta '+no+' registrada por '+money(total)+(method==='cash'?'. Vuelto: '+money(change)+'.':'. Tarjeta simulada.'));
+ };
+ pos();
+}
+if(app){
+ const resetView=()=>{if(app==='shop'){ $('search').value='';$('category').value='';shop(); }if(app==='gym'){ $('search').value='';$('status-filter').value='';$('member-form').reset();gym(); }if(app==='pos'){ $('search').value='';$('charge-form').reset();pos(); }};
+ $('reset').onclick=()=>{
+  const n=$('feedback');if(n.dataset.reset==='yes'){delete n.dataset.reset;state=blank();save();resetView();message('Demo reiniciada.');$('reset').textContent='Reiniciar demo';return}
+  n.dataset.reset='yes';$('reset').textContent='Confirmar reinicio';
+  message('Volvé a tocar Confirmar reinicio para borrar los cambios de esta demo.');
+ };
+ if(app==='shop')shopInit();if(app==='gym')gymInit();if(app==='pos')posInit();
+}
+
+
+</script></head><body class="app-page app-pos" data-app="pos"><a class="skip" href="#contenido">Saltar al contenido</a><header><div class="wrap top"><a class="brand" href="index.html" aria-label="Inicio del portfolio">ADC<span>.</span></a><nav aria-label="Principal"><a href="index.html#proyectos">Volver a proyectos</a><a href="#caso">Sobre el proyecto</a></nav></div></header><main id="contenido"><section class="app-hero"><div class="wrap app-hero-inner"><div><p class="eyebrow">Punto de venta para gastronomía</p><h1>Caja de Turno<span>.</span></h1><p class="app-intro">Un sistema de caja para cargar pedidos, registrar cobros y cerrar el turno. Todos los importes y ventas son ficticios.</p><a class="btn" href="#demo">Probar la demo</a></div><aside><p class="eyebrow">Recorrido de prueba</p><p>Abrí con $ 10.000 de fondo, cargá un pedido, cobrá en efectivo y revisá el total esperado al cerrar.</p></aside></div></section><section class="wrap app-main" id="demo" aria-label="Demo interactiva"><div class="demo-head"><p class="tag">Demo interactiva · datos ficticios</p><button type="button" class="alt" id="reset">Reiniciar demo</button></div><div class="notice" id="feedback" role="status" aria-live="polite">Lista para probar. Los cambios quedan solo en este navegador.</div><div id="shift-state" class="state-bar"></div><div class="workspace split"><section class="panel"><h2>Menú</h2><label>Buscar en el menú<input type="search" id="search" placeholder="Ej.: hamburguesa"></label><div id="menu" class="product-grid"></div></section><div class="stacked"><section class="panel"><h2>Pedido actual</h2><div id="cart"></div><div class="total"><span>Total</span><strong id="total"></strong></div><form id="charge-form"><label>Medio de pago<select id="payment"><option value="cash">Efectivo</option><option value="card">Tarjeta simulada</option></select></label><label id="received-label">Importe recibido ($)<input id="received" type="number" min="0" max="100000000" step="1" inputmode="numeric"></label><p id="change" class="small"></p><button id="charge">Registrar cobro</button></form></section><section class="panel"><h2>Ventas del turno</h2><div id="sales"></div></section></div></div><section class="panel close-panel" id="abrir-caja"><h2>Apertura y cierre</h2><div id="shift-controls"></div></section></section><section id="caso" class="app-case"><div class="wrap"><p class="eyebrow">Sobre el proyecto</p><h2>Qué resuelve</h2><dl><div><dt>Problema</dt><dd>Cobrar sin perder de vista el pedido y poder conciliar el efectivo al final.</dd></div><div><dt>Decisión de diseño</dt><dd>Separar ventas con tarjeta del dinero que debe quedar físicamente en la caja.</dd></div><div><dt>Alcance de la demo</dt><dd>Apertura, pedidos, cobro con vuelto, resumen y cierre con diferencia. No requiere una cuenta ni datos reales.</dd></div></dl></div></section></main><footer><div class="wrap foot"><strong>Andrés Demattei Cascella</strong><a href="index.html">Volver al portfolio</a></div></footer></body></html>
