@@ -1,0 +1,26 @@
+<!doctype html><html lang="es-AR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agenda de demostración · Salón Vale</title><link rel="stylesheet" href="salon-vale-demo.css"><script src="salon-vale-demo.js" defer></script><script src="salon-vale-staff.js" defer></script><body><header><div class="top"><div class="brand"><span class="mark" aria-hidden="true">V</span><div>Salón Vale<small>Propuesta independiente · Demo</small></div></div><span class="tag">Agenda de demostración</span></div></header><main class="staff"><h1>Agenda del salón</h1><p class="muted">Probá la vista de administración con reservas ficticias. La agenda privada del salón no está conectada a esta demo.</p><div class="staff-grid"><section class="card"><div class="row between"><h2>Turnos del día</h2><div class="row"><input id="day" type="date" aria-label="Fecha de la agenda"><button type="button" id="refresh">Actualizar</button></div></div><p id="count" class="muted" role="status"></p><div id="entries"></div><form class="entry" id="block"><label for="block-time">Bloquear 30 min</label><div class="row"><select id="block-time" required></select><button id="block-btn" type="submit">Bloquear</button></div></form></section><aside class="card"><h2>Validar llegada</h2><p class="muted">Pedile el código a la persona y confirmá que coincida el nombre.</p><form id="check"><label for="code">Código del turno</label><input id="code" maxlength="12" autocomplete="off" placeholder="XXXX-XXXX" required><button class="primary wide">Buscar turno</button></form><div id="match" hidden><p id="matchText"></p><button id="arrive" class="primary wide">Registrar llegada</button></div><p id="notice" class="feedback" role="status"></p></aside></div>  <details class="card settings" id="settings">
+    <summary><span><span class="eyebrow">TU NEGOCIO</span><strong>Configurar agenda</strong><small>Días de trabajo, horarios y servicios</small></span></summary>
+    <form id="settings-form" hidden>
+      <p class="settings-callout">Los cambios se aplican a los turnos nuevos. Los que ya están confirmados mantienen su día, hora y duración.</p>
+      <section class="settings-part" aria-labelledby="week-title">
+        <h3 id="week-title">Semana habitual</h3>
+        <p class="sub">Desmarcá los días que no trabajás. Podés agregar hasta tres franjas por día.</p>
+        <div id="weekday-config"></div>
+      </section>
+      <section class="settings-part" aria-labelledby="closures-title">
+        <h3 id="closures-title">Francos y feriados</h3>
+        <p class="sub">Cerrá una fecha puntual sin cambiar tu semana habitual.</p>
+        <div class="setting-actions"><label for="closure-date">Fecha</label><input id="closure-date" type="date"><button type="button" class="secondary" id="add-closure">Cerrar ese día</button></div>
+        <div id="closure-list"></div>
+      </section>
+      <section class="settings-part" aria-labelledby="services-title">
+        <h3 id="services-title">Servicios</h3>
+        <p class="sub">La duración es el tiempo ocupado. La frecuencia define cada cuánto se ofrece un horario de inicio.</p>
+        <div id="service-config"></div><button id="add-service" type="button" class="secondary">Agregar servicio</button>
+      </section>
+      <div class="settings-save"><button type="submit" class="primary" id="settings-submit">Guardar cambios</button><button type="button" id="refresh-settings" class="secondary">Descartar cambios</button><p id="settings-message" class="note" role="status"></p></div>
+    </form>
+    <p id="settings-loading" class="note" role="status">Cargando configuración…</p>
+  </details>
+  <dialog id="confirm-dialog"><form method="dialog"><h2 id="dialog-title">Quitar turno</h2><p id="dialog-text"></p><div class="dialog-actions"><button value="cancel" class="secondary">Volver</button><button value="delete" class="primary">Confirmar</button></div></form></dialog>
+</main><footer><div class="demo-links"><a href="index.html#proyectos">Volver al portfolio</a><a href="salon-vale-reservas.html">Probar una reserva</a></div><p>Proyecto conceptual. No es el sitio oficial del salón ni acepta turnos reales. Los turnos de prueba solo se guardan en este navegador.</p></footer></body></html>
